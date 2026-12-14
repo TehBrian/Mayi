@@ -3,5 +3,5 @@ plugins {
 }
 
 group = "dev.tehbrian"
-version = "1.0.2-SNAPSHOT"
+version = "1.0.2"
 description = "A small library that eases the pain of checking the build restrictions of various plugins."
