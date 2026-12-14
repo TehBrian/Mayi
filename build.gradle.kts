@@ -1,5 +1,5 @@
 plugins {
-	id("com.github.ben-manes.versions") version "0.65.0"
+	id("io.github.ben-manes.versions") version "0.67.0"
 }
 
 group = "dev.tehbrian"
